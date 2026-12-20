@@ -38,6 +38,7 @@ If you are interested in joining VIPS, please feel free to reach out via [email]
 
 
 # 🔥 News
+- *2026.12*: &nbsp;[Burst-calibrated weight editing for low-light enhancement](/llie-weight-editing/) · [Code](https://github.com/wzhsysu/wzhsysu.github.io/tree/main/llie-weight-editing/_source) · [Results on Google Drive](https://drive.google.com/file/d/1PHFGgYg0IT7DrMhp5M1mlGO45N9ElZcn/view?usp=sharing)
 - *2026.02*: &nbsp;One paper was accepted by Pattern Recognition about low-light image enhancement. Congratulations to Qinghua.
 - *2026.02*: &nbsp;One paper was accepted by CVPR about video quality assessment. Congratulations to Jian Zou.
 - *2026.02*: &nbsp;One paper was accepted by IEEE TIP about latent fingerprint quality assessment. Congratulations to Chao Huang.

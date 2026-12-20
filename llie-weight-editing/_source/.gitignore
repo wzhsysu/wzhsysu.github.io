@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+weights/
+edits/
+inputs/
+outputs/
+*.pt
+*.pth
+*.safetensors
+*.zip
+.qa/
+scores.csv

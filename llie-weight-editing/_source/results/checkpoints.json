@@ -1,0 +1,56 @@
+{
+  "FourLLIE": {
+    "checkpoint": "eff41549274ce63e10cdece0f4e003a20d812141b9d75bc638e9db058cd34649",
+    "archive": "0cc274ce7086d138a6e56d51cdabae8b2394092cd951851b083fc69533075540",
+    "verified": 236,
+    "replay": "6b91db8665ac8a0fd8c46f857a63daada0ec23d6405a1678ac235e2a7f2da150"
+  },
+  "HVI-CIDNet": {
+    "checkpoint": "2291407125e809cc9c0614cc2d010d21d309a66eb3da33e1ee2386a68fa05894",
+    "archive": "99692fd7528ed08190384e4ae562dbed906b482bf4cdce55e7723ca30eca9f93",
+    "verified": 236,
+    "replay": "6b91db8665ac8a0fd8c46f857a63daada0ec23d6405a1678ac235e2a7f2da150"
+  },
+  "IAT": {
+    "checkpoint": "6fb32236152283d3f3633ea1b79601c7e819efbf9d87d6b4767e1db0f1f3435b",
+    "archive": "3354af6c59dab8d2e01d79f49e1852468bf76d690674627e83f608064b06705e",
+    "verified": 236,
+    "replay": "6b91db8665ac8a0fd8c46f857a63daada0ec23d6405a1678ac235e2a7f2da150"
+  },
+  "PSENet": {
+    "checkpoint": "9be55fdb2350694d4b980e3cc158df74a931110503bd9c1aac96939371a76b36",
+    "archive": "1544f149ee4d52c3fec47979755192a5758e9f19daf4bb29552f03f5b6173f02",
+    "verified": 236,
+    "replay": "6b91db8665ac8a0fd8c46f857a63daada0ec23d6405a1678ac235e2a7f2da150"
+  },
+  "PairLIE": {
+    "checkpoint": "e223ec9e66504550e69f65b631ce520be9b5c4e8e0aba882768d06af355b0631",
+    "archive": "a7b995ada81e62a74bf4f1c775c44906b5edca32a8e740a1e6bb0d9491133679",
+    "verified": 236,
+    "replay": "6b91db8665ac8a0fd8c46f857a63daada0ec23d6405a1678ac235e2a7f2da150"
+  },
+  "Retinexformer": {
+    "checkpoint": "539bd16c4da6179e45616329f249c4672951b1045193428e1d042c50d4b65a0b",
+    "archive": "e858f9a563f5fe060578ffdf154d2828d53bb7159e14b2a7d4bf83a0f91ff253",
+    "verified": 236,
+    "replay": "6b91db8665ac8a0fd8c46f857a63daada0ec23d6405a1678ac235e2a7f2da150"
+  },
+  "SCI": {
+    "checkpoint": "4ff1e7e66e8f18114f790e5085ca4c936f0858e329e7ad1cb65b8aa09a9c6916",
+    "archive": "b23bfc759ffec230a725216b3a4cd591604b2ee642826294c518b09d67f63fdf",
+    "verified": 236,
+    "replay": "6b91db8665ac8a0fd8c46f857a63daada0ec23d6405a1678ac235e2a7f2da150"
+  },
+  "Zero-DCE++": {
+    "checkpoint": "ca8855b90df9a80fa4195a831f33d3476b1964f787eb70602797c773067f3b84",
+    "archive": "5a6a24b65aeec04d9e8a7187c179e7fbcac1b67a4241f19e72516507584207a7",
+    "verified": 236,
+    "replay": "6b91db8665ac8a0fd8c46f857a63daada0ec23d6405a1678ac235e2a7f2da150"
+  },
+  "Zero-DCE": {
+    "checkpoint": "a4395acb874f320375d9704997cef874eaaaaa26a1777ceb29a92b70f74c3612",
+    "archive": "432e63b5d857d3327e5965ba3ca1652c7bd2dbcfdc7c3dca7a5fd2f70eaa43ca",
+    "verified": 236,
+    "replay": "6b91db8665ac8a0fd8c46f857a63daada0ec23d6405a1678ac235e2a7f2da150"
+  }
+}

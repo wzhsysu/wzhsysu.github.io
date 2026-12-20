@@ -1,0 +1,17 @@
+{
+  "pytorch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA RTX PRO 5000 72GB Blackwell",
+  "cudnn": 91002,
+  "warmup": 3,
+  "python": "3.10",
+  "numpy": "2.2.6",
+  "Pillow": "12.3.0",
+  "pyiqa": "0.1.14.1",
+  "qalign": "q-future/one-align",
+  "revision": "dcc603b95aa0ebd82afa696d4a1e20d11fc80ddb",
+  "precision": "FP32 enhancer, FP16 Q-Align",
+  "batch": 1,
+  "transformers_qalign": "4.36.1",
+  "transformers_pyiqa": "4.50.1"
+}
